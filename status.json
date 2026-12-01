@@ -2,7 +2,7 @@
   "version": 1,
   "findings": {
     "F-0014": {"state":"in-progress","by":"thomaslavaur","at":"2026-12-01T11:54:55.021Z"},
-    "F-0033": {"state":"in-progress","by":"thomaslavaur","at":"2026-12-01T11:54:55.304Z"},
+    "F-0033": {"state":"wontfix","by":"thomaslavaur","at":"2026-12-01T11:55:25.227Z"},
     "F-0124": {"state":"in-progress","by":"thomaslavaur","at":"2026-12-01T11:54:55.933Z"},
     "F-0145": {"state":"in-progress","by":"thomaslavaur","at":"2026-12-01T11:54:37.559Z"},
     "F-0156": {"state":"in-progress","by":"thomaslavaur","at":"2026-12-01T11:54:32.537Z"},
