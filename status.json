@@ -1,6 +1,7 @@
 {
   "version": 1,
   "findings": {
+    "F-0156": {"state":"in-progress","by":"thomaslavaur","at":"2026-12-01T11:39:14.295Z"},
     "F-0231": {"state":"in-progress","by":"thomaslavaur","at":"2026-12-01T11:30:42.845Z"}
   }
 }
