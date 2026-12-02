@@ -2,6 +2,7 @@
   "version": 1,
   "findings": {
     "F-0014": {"state":"in-progress","by":"thomaslavaur","at":"2026-12-01T11:54:55.021Z"},
+    "F-0021": {"state":"in-progress","by":"thomaslavaur","at":"2026-12-02T12:26:50.369Z"},
     "F-0024": {"state":"done","by":"thomaslavaur","at":"2026-12-02T12:21:57.190Z"},
     "F-0025": {"state":"wontfix","by":"thomaslavaur","at":"2026-12-02T12:16:36.262Z"},
     "F-0031": {"state":"done","by":"thomaslavaur","at":"2026-12-02T12:21:38.119Z"},
