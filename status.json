@@ -3,6 +3,7 @@
   "findings": {
     "F-0014": {"state":"in-progress","by":"thomaslavaur","at":"2026-12-01T11:54:55.021Z"},
     "F-0024": {"state":"wontfix","by":"thomaslavaur","at":"2026-12-02T12:15:15.879Z"},
+    "F-0025": {"state":"wontfix","by":"thomaslavaur","at":"2026-12-02T12:16:36.262Z"},
     "F-0033": {"state":"in-progress","by":"thomaslavaur","at":"2026-12-01T14:37:20.936Z"},
     "F-0083": {"state":"done","by":"thomaslavaur","at":"2026-12-02T08:59:12.390Z"},
     "F-0124": {"state":"done","by":"thomaslavaur","at":"2026-12-02T08:26:18.865Z"},
