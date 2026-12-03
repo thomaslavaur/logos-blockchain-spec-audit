@@ -7,7 +7,7 @@
     "F-0027": {"note":"just change the wording: \"A deposit creates its outputs under the keys its depositor chooses, and the holder of each output withdraws it alone. A withdrawal shows only a nullifier, which a channel cannot link to a commitment without the key of the holder.\"","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
     "F-0029": {"note":"Not an issue","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
     "F-0031": {"note":"","note_by":"thomaslavaur","note_at":"2026-12-03T10:58:43.189Z","links":{"408":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:58:42.107Z"},
-    "F-0032": {"note":"PR 408 fixes it","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z","links":{"408":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:58:47.934Z"},
+    "F-0032": {"note":"","note_by":"thomaslavaur","note_at":"2026-12-03T10:58:49.297Z","links":{"408":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:58:47.934Z"},
     "F-0046": {"note":"Agreed","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
     "F-0054": {"note":"Same as F-0025 this is a design choice","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
     "F-0074": {"note":"Fixed by PR 436","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
