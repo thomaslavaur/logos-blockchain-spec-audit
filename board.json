@@ -1,54 +1,791 @@
 {
-  "version": 1,
   "findings": {
-    "F-0021": {"note":"we need to constrain posting_timeout <= posting_timeframe","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z","links":{"586":true},"links_by":"thomaslavaur","links_at":"2026-12-03T11:17:21.061Z"},
-    "F-0024": {"note":"","note_by":"thomaslavaur","note_at":"2026-12-03T10:58:37.852Z","links":{"506":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:58:36.370Z"},
-    "F-0025": {"note":"This is a design choice that we won't fix for now.","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
-    "F-0027": {"note":"just change the wording: \"A deposit creates its outputs under the keys its depositor chooses, and the holder of each output withdraws it alone. A withdrawal shows only a nullifier, which a channel cannot link to a commitment without the key of the holder.\"","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z","links":{"587":true},"links_by":"thomaslavaur","links_at":"2026-12-03T11:17:25.005Z"},
-    "F-0029": {"note":"Not an issue","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
-    "F-0031": {"note":"","note_by":"thomaslavaur","note_at":"2026-12-03T10:58:43.189Z","links":{"408":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:58:42.107Z"},
-    "F-0032": {"note":"","note_by":"thomaslavaur","note_at":"2026-12-03T10:58:49.297Z","links":{"408":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:58:47.934Z"},
-    "F-0046": {"note":"Agreed","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z","links":{"587":true},"links_by":"thomaslavaur","links_at":"2026-12-03T11:17:27.589Z"},
-    "F-0054": {"note":"Same as F-0025 this is a design choice","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
-    "F-0074": {"note":"","note_by":"thomaslavaur","note_at":"2026-12-03T10:59:19.041Z","links":{"436":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:59:15.553Z"},
-    "F-0102": {"links":{"583":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0103": {"links":{"583":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0123": {"links":{"583":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0125": {"links":{"583":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0136": {"note":"","note_by":"thomaslavaur","note_at":"2026-12-03T10:58:05.587Z","links":{"528":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:58:03.425Z"},
-    "F-0164": {"note":"this is already done and in the circuits nobody is expected to redo the circuits","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
-    "F-0167": {"note":"we can precise that in the specs. Look at the node","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z","links":{"587":true},"links_by":"thomaslavaur","links_at":"2026-12-03T11:17:01.372Z"},
-    "F-0177": {"note":"fix it both in spec and code by only picking a peer once its first block validates, treat an empty first answer as a failure, and fall back to the other peers' streams instead of giving up.","note_by":"thomaslavaur","note_at":"2026-12-03T10:51:08.425Z","links":{"586":true},"links_by":"thomaslavaur","links_at":"2026-12-03T11:17:10.649Z"},
-    "F-0182": {"note":"yes just switch from HTTP to HTTPS in the secs","note_by":"thomaslavaur","note_at":"2026-12-03T10:45:14.931Z","links":{"587":true},"links_by":"thomaslavaur","links_at":"2026-12-03T11:17:14.853Z"},
-    "F-0190": {"note":"","note_by":"thomaslavaur","note_at":"2026-12-03T10:58:18.420Z","links":{"528":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:58:15.961Z"},
-    "F-0217": {"note":"true specify it following rust code implementation","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z","links":{"587":true},"links_by":"thomaslavaur","links_at":"2026-12-03T11:17:36.877Z"},
-    "F-0232": {"note":"","note_by":"thomaslavaur","note_at":"2026-12-03T10:58:31.703Z","links":{"578":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:58:24.546Z"},
-    "F-0268": {"note":"can add a single sentence to fix: \"Messages use bincode 1.x with little-endian fixed-width integers and no trailing bytes. Each protocol bounds the size of its messages, and a decoder rejects a message larger than that bound, or one whose length prefix exceeds the bytes remaining, before allocating for it.\"","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z","links":{"587":true},"links_by":"thomaslavaur","links_at":"2026-12-03T11:16:38.710Z"},
-    "F-0308": {"note":"just drop the word if it doesn't make sense anymore","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z","links":{"587":true},"links_by":"thomaslavaur","links_at":"2026-12-03T11:16:43.972Z"},
-    "F-0327": {"note":"follow what the node is doing to precise it ","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z","links":{"587":true},"links_by":"thomaslavaur","links_at":"2026-12-03T11:16:50.332Z"},
-    "F-0337": {"note":"","note_by":"thomaslavaur","note_at":"2026-12-03T10:59:10.565Z","links":{"480":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:59:06.572Z"},
-    "F-0345": {"links":{"538":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0350": {"links":{"535":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0351": {"links":{"535":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0352": {"links":{"535":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0353": {"links":{"535":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0356": {"links":{"535":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0357": {"links":{"535":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0358": {"links":{"535":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0359": {"links":{"535":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0375": {"links":{"535":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0376": {"note":"agreed","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z","links":{"587":true},"links_by":"thomaslavaur","links_at":"2026-12-03T11:17:40.826Z"},
-    "F-0377": {"links":{"535":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0378": {"links":{"535":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0379": {"note":"Yes it needs a fix to precise the verification. We won't spend time fixing it because we won't deal with the ceremony","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
-    "F-0381": {"links":{"535":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0382": {"links":{"535":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0383": {"links":{"535":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0384": {"links":{"535":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0407": {"note":"This needs a fix to align with the rest of the specs and implementation","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z","links":{"587":true},"links_by":"thomaslavaur","links_at":"2026-12-03T11:17:44.704Z"},
-    "F-0421": {"links":{"583":true},"links_by":"megonen","links_at":"2026-12-03T11:54:56.000Z"},
-    "F-0440": {"note":"no DST just \n1. Define merkle_root normatively in Cryptarchia. A node is BLAKE2b-256(left || right) with no tag. Leaves are padded to the next power of two with all-zero leaves. An empty list's root is 32 zero bytes. Today only the test-vector prose states these.\n2. Fix the depth argument in the annex at line 437. It should say depth is bound because leaves are tagged mantle_txhash values, not because the leaf count changes the depth. It should also say this holds only while every leaf is a tagged hash.","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z","links":{"587":true},"links_by":"thomaslavaur","links_at":"2026-12-03T11:17:33.510Z"},
-    "F-0447": {"note":"Agreed, to do following the node implementation","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z","links":{"587":true},"links_by":"thomaslavaur","links_at":"2026-12-03T11:16:55.709Z"},
-    "F-0585": {"links":{"506":true,"585":false},"links_by":"thomaslavaur","links_at":"2026-12-03T10:48:17.128Z"}
-  }
+    "F-0021": {
+      "links": {
+        "586": true
+      },
+      "links_at": "2026-12-03T11:17:21.061Z",
+      "links_by": "thomaslavaur",
+      "note": "we need to constrain posting_timeout <= posting_timeframe",
+      "note_at": "2026-12-03T10:28:30.927Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0024": {
+      "links": {
+        "506": true
+      },
+      "links_at": "2026-12-03T10:58:36.370Z",
+      "links_by": "thomaslavaur",
+      "note": "",
+      "note_at": "2026-12-03T10:58:37.852Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0025": {
+      "note": "This is a design choice that we won't fix for now.",
+      "note_at": "2026-12-03T10:28:30.927Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0027": {
+      "links": {
+        "587": true
+      },
+      "links_at": "2026-12-03T11:17:25.005Z",
+      "links_by": "thomaslavaur",
+      "note": "just change the wording: \"A deposit creates its outputs under the keys its depositor chooses, and the holder of each output withdraws it alone. A withdrawal shows only a nullifier, which a channel cannot link to a commitment without the key of the holder.\"",
+      "note_at": "2026-12-03T10:28:30.927Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0029": {
+      "note": "Not an issue",
+      "note_at": "2026-12-03T10:28:30.927Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0031": {
+      "links": {
+        "408": true
+      },
+      "links_at": "2026-12-03T10:58:42.107Z",
+      "links_by": "thomaslavaur",
+      "note": "",
+      "note_at": "2026-12-03T10:58:43.189Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0032": {
+      "links": {
+        "408": true
+      },
+      "links_at": "2026-12-03T10:58:47.934Z",
+      "links_by": "thomaslavaur",
+      "note": "",
+      "note_at": "2026-12-03T10:58:49.297Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0046": {
+      "links": {
+        "587": true
+      },
+      "links_at": "2026-12-03T11:17:27.589Z",
+      "links_by": "thomaslavaur",
+      "note": "Agreed",
+      "note_at": "2026-12-03T10:28:30.927Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0054": {
+      "note": "Same as F-0025 this is a design choice",
+      "note_at": "2026-12-03T10:28:30.927Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0074": {
+      "links": {
+        "436": true
+      },
+      "links_at": "2026-12-03T10:59:15.553Z",
+      "links_by": "thomaslavaur",
+      "note": "",
+      "note_at": "2026-12-03T10:59:19.041Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0077": {
+      "links": {
+        "436": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0102": {
+      "links": {
+        "583": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0103": {
+      "links": {
+        "583": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0123": {
+      "links": {
+        "583": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0125": {
+      "links": {
+        "583": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0132": {
+      "links": {
+        "580": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0136": {
+      "links": {
+        "528": true
+      },
+      "links_at": "2026-12-03T10:58:03.425Z",
+      "links_by": "thomaslavaur",
+      "note": "",
+      "note_at": "2026-12-03T10:58:05.587Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0150": {
+      "links": {
+        "532": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0164": {
+      "note": "this is already done and in the circuits nobody is expected to redo the circuits",
+      "note_at": "2026-12-03T10:28:30.927Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0167": {
+      "links": {
+        "587": true
+      },
+      "links_at": "2026-12-03T11:17:01.372Z",
+      "links_by": "thomaslavaur",
+      "note": "we can precise that in the specs. Look at the node",
+      "note_at": "2026-12-03T10:28:30.927Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0170": {
+      "links": {
+        "587": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0175": {
+      "links": {
+        "571": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0177": {
+      "links": {
+        "586": true
+      },
+      "links_at": "2026-12-03T11:17:10.649Z",
+      "links_by": "thomaslavaur",
+      "note": "fix it both in spec and code by only picking a peer once its first block validates, treat an empty first answer as a failure, and fall back to the other peers' streams instead of giving up.",
+      "note_at": "2026-12-03T10:51:08.425Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0181": {
+      "links": {
+        "475": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0182": {
+      "links": {
+        "587": true
+      },
+      "links_at": "2026-12-03T11:17:14.853Z",
+      "links_by": "thomaslavaur",
+      "note": "yes just switch from HTTP to HTTPS in the secs",
+      "note_at": "2026-12-03T10:45:14.931Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0190": {
+      "links": {
+        "528": true
+      },
+      "links_at": "2026-12-03T10:58:15.961Z",
+      "links_by": "thomaslavaur",
+      "note": "",
+      "note_at": "2026-12-03T10:58:18.420Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0195": {
+      "links": {
+        "468": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0198": {
+      "links": {
+        "532": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0206": {
+      "links": {
+        "558": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0207": {
+      "links": {
+        "587": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0215": {
+      "links": {
+        "532": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0217": {
+      "links": {
+        "587": true
+      },
+      "links_at": "2026-12-03T11:17:36.877Z",
+      "links_by": "thomaslavaur",
+      "note": "true specify it following rust code implementation",
+      "note_at": "2026-12-03T10:28:30.928Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0218": {
+      "links": {
+        "587": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0229": {
+      "links": {
+        "430": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0232": {
+      "links": {
+        "578": true
+      },
+      "links_at": "2026-12-03T10:58:24.546Z",
+      "links_by": "thomaslavaur",
+      "note": "",
+      "note_at": "2026-12-03T10:58:31.703Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0239": {
+      "links": {
+        "578": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0251": {
+      "links": {
+        "581": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0253": {
+      "links": {
+        "578": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0255": {
+      "links": {
+        "578": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0256": {
+      "links": {
+        "578": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0257": {
+      "links": {
+        "578": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0260": {
+      "links": {
+        "580": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0261": {
+      "links": {
+        "580": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0262": {
+      "links": {
+        "580": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0268": {
+      "links": {
+        "587": true
+      },
+      "links_at": "2026-12-03T11:16:38.710Z",
+      "links_by": "thomaslavaur",
+      "note": "can add a single sentence to fix: \"Messages use bincode 1.x with little-endian fixed-width integers and no trailing bytes. Each protocol bounds the size of its messages, and a decoder rejects a message larger than that bound, or one whose length prefix exceeds the bytes remaining, before allocating for it.\"",
+      "note_at": "2026-12-03T10:28:30.928Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0271": {
+      "links": {
+        "580": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0272": {
+      "links": {
+        "580": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0273": {
+      "links": {
+        "578": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0275": {
+      "links": {
+        "578": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0276": {
+      "links": {
+        "578": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0277": {
+      "links": {
+        "578": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0279": {
+      "links": {
+        "578": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0280": {
+      "links": {
+        "578": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0291": {
+      "links": {
+        "506": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0292": {
+      "links": {
+        "506": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0306": {
+      "links": {
+        "430": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0308": {
+      "links": {
+        "587": true
+      },
+      "links_at": "2026-12-03T11:16:43.972Z",
+      "links_by": "thomaslavaur",
+      "note": "just drop the word if it doesn't make sense anymore",
+      "note_at": "2026-12-03T10:28:30.928Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0327": {
+      "links": {
+        "587": true
+      },
+      "links_at": "2026-12-03T11:16:50.332Z",
+      "links_by": "thomaslavaur",
+      "note": "follow what the node is doing to precise it ",
+      "note_at": "2026-12-03T10:28:30.928Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0337": {
+      "links": {
+        "480": true
+      },
+      "links_at": "2026-12-03T10:59:06.572Z",
+      "links_by": "thomaslavaur",
+      "note": "",
+      "note_at": "2026-12-03T10:59:10.565Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0342": {
+      "links": {
+        "473": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0343": {
+      "links": {
+        "473": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0345": {
+      "links": {
+        "538": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0350": {
+      "links": {
+        "535": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0351": {
+      "links": {
+        "535": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0352": {
+      "links": {
+        "535": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0353": {
+      "links": {
+        "535": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0356": {
+      "links": {
+        "535": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0357": {
+      "links": {
+        "535": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0358": {
+      "links": {
+        "535": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0359": {
+      "links": {
+        "535": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0364": {
+      "links": {
+        "473": true,
+        "573": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0375": {
+      "links": {
+        "535": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0376": {
+      "links": {
+        "587": true
+      },
+      "links_at": "2026-12-03T11:17:40.826Z",
+      "links_by": "thomaslavaur",
+      "note": "agreed",
+      "note_at": "2026-12-03T10:28:30.928Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0377": {
+      "links": {
+        "535": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0378": {
+      "links": {
+        "535": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0379": {
+      "note": "Yes it needs a fix to precise the verification. We won't spend time fixing it because we won't deal with the ceremony",
+      "note_at": "2026-12-03T10:28:30.928Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0381": {
+      "links": {
+        "535": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0382": {
+      "links": {
+        "535": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0383": {
+      "links": {
+        "535": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0384": {
+      "links": {
+        "535": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0398": {
+      "links": {
+        "532": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0399": {
+      "links": {
+        "529": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0403": {
+      "links": {
+        "468": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0407": {
+      "links": {
+        "587": true
+      },
+      "links_at": "2026-12-03T11:17:44.704Z",
+      "links_by": "thomaslavaur",
+      "note": "This needs a fix to align with the rest of the specs and implementation",
+      "note_at": "2026-12-03T10:28:30.928Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0421": {
+      "links": {
+        "583": true
+      },
+      "links_at": "2026-12-03T11:54:56.000Z",
+      "links_by": "megonen"
+    },
+    "F-0440": {
+      "links": {
+        "587": true
+      },
+      "links_at": "2026-12-03T11:17:33.510Z",
+      "links_by": "thomaslavaur",
+      "note": "no DST just \n1. Define merkle_root normatively in Cryptarchia. A node is BLAKE2b-256(left || right) with no tag. Leaves are padded to the next power of two with all-zero leaves. An empty list's root is 32 zero bytes. Today only the test-vector prose states these.\n2. Fix the depth argument in the annex at line\u00a0437. It should say depth is bound because leaves are tagged mantle_txhash values, not because the leaf count changes the depth. It should also say this holds only while every leaf is a tagged hash.",
+      "note_at": "2026-12-03T10:28:30.928Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0447": {
+      "links": {
+        "587": true
+      },
+      "links_at": "2026-12-03T11:16:55.709Z",
+      "links_by": "thomaslavaur",
+      "note": "Agreed, to do following the node implementation",
+      "note_at": "2026-12-03T10:28:30.928Z",
+      "note_by": "thomaslavaur"
+    },
+    "F-0451": {
+      "links": {
+        "506": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0456": {
+      "links": {
+        "506": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0457": {
+      "links": {
+        "587": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0498": {
+      "links": {
+        "430": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0499": {
+      "links": {
+        "430": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0500": {
+      "links": {
+        "430": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0502": {
+      "links": {
+        "430": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0503": {
+      "links": {
+        "430": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0565": {
+      "links": {
+        "506": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0566": {
+      "links": {
+        "506": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0567": {
+      "links": {
+        "506": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0583": {
+      "links": {
+        "506": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0584": {
+      "links": {
+        "506": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0585": {
+      "links": {
+        "506": true,
+        "585": false
+      },
+      "links_at": "2026-12-03T10:48:17.128Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0586": {
+      "links": {
+        "506": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0589": {
+      "links": {
+        "506": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    },
+    "F-0656": {
+      "links": {
+        "430": true
+      },
+      "links_at": "2026-12-03T12:17:26.000Z",
+      "links_by": "thomaslavaur"
+    }
+  },
+  "version": 1
 }
