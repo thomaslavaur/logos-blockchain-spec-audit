@@ -18,7 +18,7 @@
     "F-0182": {"note":"yes just switch from HTTP to HTTPS in the secs","note_by":"thomaslavaur","note_at":"2026-12-03T10:45:14.931Z"},
     "F-0190": {"note":"","note_by":"thomaslavaur","note_at":"2026-12-03T10:58:18.420Z","links":{"528":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:58:15.961Z"},
     "F-0217": {"note":"true specify it following rust code implementation","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
-    "F-0232": {"note":"Fix already in #578","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
+    "F-0232": {"note":"Fix already in #578","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z","links":{"578":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:58:24.546Z"},
     "F-0268": {"note":"can add a single sentence to fix: \"Messages use bincode 1.x with little-endian fixed-width integers and no trailing bytes. Each protocol bounds the size of its messages, and a decoder rejects a message larger than that bound, or one whose length prefix exceeds the bytes remaining, before allocating for it.\"","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
     "F-0308": {"note":"just drop the word if it doesn't make sense anymore","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
     "F-0327": {"note":"follow what the node is doing to precise it ","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
