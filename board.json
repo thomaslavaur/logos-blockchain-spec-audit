@@ -22,7 +22,7 @@
     "F-0268": {"note":"can add a single sentence to fix: \"Messages use bincode 1.x with little-endian fixed-width integers and no trailing bytes. Each protocol bounds the size of its messages, and a decoder rejects a message larger than that bound, or one whose length prefix exceeds the bytes remaining, before allocating for it.\"","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
     "F-0308": {"note":"just drop the word if it doesn't make sense anymore","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
     "F-0327": {"note":"follow what the node is doing to precise it ","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
-    "F-0337": {"note":"Done in PR 480","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
+    "F-0337": {"note":"Done in PR 480","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z","links":{"480":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:59:06.572Z"},
     "F-0376": {"note":"agreed","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
     "F-0379": {"note":"Yes it needs a fix to precise the verification. We won't spend time fixing it because we won't deal with the ceremony","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
     "F-0407": {"note":"This needs a fix to align with the rest of the specs and implementation","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
