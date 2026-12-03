@@ -10,7 +10,7 @@
     "F-0032": {"note":"","note_by":"thomaslavaur","note_at":"2026-12-03T10:58:49.297Z","links":{"408":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:58:47.934Z"},
     "F-0046": {"note":"Agreed","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
     "F-0054": {"note":"Same as F-0025 this is a design choice","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
-    "F-0074": {"note":"Fixed by PR 436","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z","links":{"436":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:59:15.553Z"},
+    "F-0074": {"note":"","note_by":"thomaslavaur","note_at":"2026-12-03T10:59:19.041Z","links":{"436":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:59:15.553Z"},
     "F-0136": {"note":"","note_by":"thomaslavaur","note_at":"2026-12-03T10:58:05.587Z","links":{"528":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:58:03.425Z"},
     "F-0164": {"note":"this is already done and in the circuits nobody is expected to redo the circuits","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
     "F-0167": {"note":"we can precise that in the specs. Look at the node","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
