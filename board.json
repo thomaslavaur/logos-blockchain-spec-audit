@@ -16,7 +16,7 @@
     "F-0167": {"note":"we can precise that in the specs. Look at the node","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
     "F-0177": {"note":"fix it both in spec and code by only picking a peer once its first block validates, treat an empty first answer as a failure, and fall back to the other peers' streams instead of giving up.","note_by":"thomaslavaur","note_at":"2026-12-03T10:51:08.425Z"},
     "F-0182": {"note":"yes just switch from HTTP to HTTPS in the secs","note_by":"thomaslavaur","note_at":"2026-12-03T10:45:14.931Z"},
-    "F-0190": {"note":"suggested in PR 528","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z","links":{"528":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:58:15.961Z"},
+    "F-0190": {"note":"","note_by":"thomaslavaur","note_at":"2026-12-03T10:58:18.420Z","links":{"528":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:58:15.961Z"},
     "F-0217": {"note":"true specify it following rust code implementation","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
     "F-0232": {"note":"Fix already in #578","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
     "F-0268": {"note":"can add a single sentence to fix: \"Messages use bincode 1.x with little-endian fixed-width integers and no trailing bytes. Each protocol bounds the size of its messages, and a decoder rejects a message larger than that bound, or one whose length prefix exceeds the bytes remaining, before allocating for it.\"","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
