@@ -27,6 +27,7 @@
     "F-0379": {"note":"Yes it needs a fix to precise the verification. We won't spend time fixing it because we won't deal with the ceremony","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
     "F-0407": {"note":"This needs a fix to align with the rest of the specs and implementation","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
     "F-0440": {"note":"no DST just \n1. Define merkle_root normatively in Cryptarchia. A node is BLAKE2b-256(left || right) with no tag. Leaves are padded to the next power of two with all-zero leaves. An empty list's root is 32 zero bytes. Today only the test-vector prose states these.\n2. Fix the depth argument in the annex at line 437. It should say depth is bound because leaves are tagged mantle_txhash values, not because the leaf count changes the depth. It should also say this holds only while every leaf is a tagged hash.","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
-    "F-0447": {"note":"Agreed, to do following the node implementation","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"}
+    "F-0447": {"note":"Agreed, to do following the node implementation","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
+    "F-0585": {"links":{"585":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:47:58.338Z"}
   }
 }
