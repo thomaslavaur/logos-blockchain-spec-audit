@@ -10,7 +10,7 @@
     "F-0031": {"state":"done","by":"thomaslavaur","at":"2026-12-02T12:21:38.119Z"},
     "F-0032": {"state":"done","by":"thomaslavaur","at":"2026-12-02T12:23:43.069Z"},
     "F-0033": {"state":"in-progress","by":"thomaslavaur","at":"2026-12-01T14:37:20.936Z"},
-    "F-0046": {"state":"in-progress","by":"thomaslavaur","at":"2026-12-02T13:49:30.834Z"},
+    "F-0046": {"state":"todo","by":"thomaslavaur","at":"2026-12-03T10:30:16.864Z"},
     "F-0054": {"state":"wontfix","by":"thomaslavaur","at":"2026-12-02T12:24:56.142Z"},
     "F-0074": {"state":"done","by":"thomaslavaur","at":"2026-12-02T14:22:51.979Z"},
     "F-0083": {"state":"done","by":"thomaslavaur","at":"2026-12-02T08:59:12.390Z"},
@@ -68,7 +68,7 @@
     "F-0414": {"state":"in-progress","by":"thomaslavaur","at":"2026-12-01T11:54:52.236Z"},
     "F-0421": {"state":"in-progress","by":"megonen","at":"2026-12-02T19:04:35.000Z"},
     "F-0435": {"state":"in-progress","by":"thomaslavaur","at":"2026-12-01T11:54:36.558Z"},
-    "F-0440": {"state":"in-progress","by":"thomaslavaur","at":"2026-12-02T13:54:04.535Z"},
+    "F-0440": {"state":"todo","by":"thomaslavaur","at":"2026-12-03T10:30:19.893Z"},
     "F-0447": {"state":"todo","by":"thomaslavaur","at":"2026-12-03T10:30:01.870Z"}
   }
 }
