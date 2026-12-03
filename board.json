@@ -15,6 +15,7 @@
     "F-0164": {"note":"this is already done and in the circuits nobody is expected to redo the circuits","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
     "F-0167": {"note":"we can precise that in the specs. Look at the node","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
     "F-0177": {"note":"Opened a discord discussion https://discord.com/channels/973324189794697286/1577709576634114090","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
+    "F-0182": {"note":"yes just switch from HTTP to HTTPS in the secs","note_by":"thomaslavaur","note_at":"2026-12-03T10:45:14.931Z"},
     "F-0190": {"note":"suggested in PR 528","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
     "F-0217": {"note":"true specify it following rust code implementation","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
     "F-0232": {"note":"Fix already in #578","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
