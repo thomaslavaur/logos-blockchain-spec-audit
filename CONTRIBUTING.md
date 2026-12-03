@@ -12,7 +12,7 @@ Each finding on this board is fixed by a pull request (PR) on `logos-co/logos-li
 ## 2. Name the branch
 
 - The branch name contains `f-NNNN`, the ID of the finding, for example `<initials>/audit-f-0146-<short-slug>`. This is how the board links your PR to the finding.
-- For several findings, name the main one in the branch, then link the PR to the others by its number in their panels on the board.
+- For several findings, put every ID in the branch name, for example `<initials>/audit-f-0021-f-0177-<short-slug>`, so the board links the PR to each of them. Link a PR by its number in a finding's panel only when its branch cannot be renamed.
 - The branch name is the only place a finding ID goes.
 
 ## 3. Open the PR
