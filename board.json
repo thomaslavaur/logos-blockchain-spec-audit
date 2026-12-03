@@ -2,7 +2,7 @@
   "version": 1,
   "findings": {
     "F-0021": {"note":"we need to constrain posting_timeout <= posting_timeframe","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
-    "F-0024": {"note":"PR 506 fixes it","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
+    "F-0024": {"note":"PR 506 fixes it","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z","links":{"506":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:58:36.370Z"},
     "F-0025": {"note":"This is a design choice that we won't fix for now.","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
     "F-0027": {"note":"just change the wording: \"A deposit creates its outputs under the keys its depositor chooses, and the holder of each output withdraws it alone. A withdrawal shows only a nullifier, which a channel cannot link to a commitment without the key of the holder.\"","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
     "F-0029": {"note":"Not an issue","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.927Z"},
