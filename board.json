@@ -20,7 +20,7 @@
     "F-0217": {"note":"true specify it following rust code implementation","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
     "F-0232": {"note":"","note_by":"thomaslavaur","note_at":"2026-12-03T10:58:31.703Z","links":{"578":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:58:24.546Z"},
     "F-0268": {"note":"can add a single sentence to fix: \"Messages use bincode 1.x with little-endian fixed-width integers and no trailing bytes. Each protocol bounds the size of its messages, and a decoder rejects a message larger than that bound, or one whose length prefix exceeds the bytes remaining, before allocating for it.\"","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z","links":{"587":true},"links_by":"thomaslavaur","links_at":"2026-12-03T11:16:38.710Z"},
-    "F-0308": {"note":"just drop the word if it doesn't make sense anymore","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
+    "F-0308": {"note":"just drop the word if it doesn't make sense anymore","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z","links":{"587":true},"links_by":"thomaslavaur","links_at":"2026-12-03T11:16:43.972Z"},
     "F-0327": {"note":"follow what the node is doing to precise it ","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
     "F-0337": {"note":"","note_by":"thomaslavaur","note_at":"2026-12-03T10:59:10.565Z","links":{"480":true},"links_by":"thomaslavaur","links_at":"2026-12-03T10:59:06.572Z"},
     "F-0376": {"note":"agreed","note_by":"thomaslavaur","note_at":"2026-12-03T10:28:30.928Z"},
